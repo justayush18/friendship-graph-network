@@ -1,0 +1,5 @@
+javac SocialNetworkServer.java
+java SocialNetworkServer
+npm run dev
+
+1.noraml without cursor moving 2. when you move cursor or take cursor near to ORB it will react like that pic (and this is the react bit page so need of making from starch): instead of login panel we will do like this this page will be my welcome page when fronted start this the first page will show and after click on welcome page you will redirect to our main social network page so listen carefully : 1. this is the wel come page ,in this page it will react when we press enter so one matching enter button and after pressing ENTER we get social network page 2. and this page will also show when backend server or port is closed and it will wont show welcome but it will show some error msg 
